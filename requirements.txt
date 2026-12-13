@@ -1,0 +1,12 @@
+# For the local demo/test scripts in this folder (scripts/load_test.py,
+# scripts/cost_comparison_demo.py). The service's own dependencies live in
+# moderaai/requirements.txt, installed inside its container build.
+
+requests==2.32.3
+google-genai==2.14.0
+flask==3.1.3
+gunicorn==26.0.0
+google-genai==2.14.0
+google-cloud-firestore==2.28.0
+tenacity==9.1.4
+pydantic==2.13.4
